@@ -2963,17 +2963,17 @@
         {
             "casa": "LUIGIONEL MESSI",
             "visitante": "BOTTONS CASCAVEL",
-            "placar_casa": 0,
-            "placar_visitante": 0,
-            "placar_casa_capitao": 0,
-            "placar_visitante_capitao": 0
+            "placar_casa": 2,
+            "placar_visitante": 2,
+            "placar_casa_capitao": 2,
+            "placar_visitante_capitao": 2
         },
         {
             "casa": "Pepethinaikos AC",
             "visitante": "Data CFC",
-            "placar_casa": 0,
+            "placar_casa": 7,
             "placar_visitante": 0,
-            "placar_casa_capitao": 0,
+            "placar_casa_capitao": 7,
             "placar_visitante_capitao": 0
         },
         {
@@ -2987,10 +2987,10 @@
         {
             "casa": "Total 12 FC",
             "visitante": "Wakanda_sport_club",
-            "placar_casa": 0,
-            "placar_visitante": 0,
-            "placar_casa_capitao": 0,
-            "placar_visitante_capitao": 0
+            "placar_casa": 2,
+            "placar_visitante": 7,
+            "placar_casa_capitao": 2,
+            "placar_visitante_capitao": 7
         },
         {
             "casa": "CL11 FC",
@@ -3027,10 +3027,10 @@
         {
             "casa": "S.E. BURROW LSU",
             "visitante": "S.C Milagroso",
-            "placar_casa": 0,
-            "placar_visitante": 0,
-            "placar_casa_capitao": 0,
-            "placar_visitante_capitao": 0
+            "placar_casa": 5,
+            "placar_visitante": 2,
+            "placar_casa_capitao": 5,
+            "placar_visitante_capitao": 2
         }
     ],
     "Rodada 38": [
