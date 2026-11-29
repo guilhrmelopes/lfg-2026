@@ -2955,9 +2955,9 @@
         {
             "casa": "Decc F.C",
             "visitante": "JAKTE FC",
-            "placar_casa": 0,
+            "placar_casa": 3,
             "placar_visitante": 0,
-            "placar_casa_capitao": 0,
+            "placar_casa_capitao": 3,
             "placar_visitante_capitao": 0
         },
         {
@@ -2979,10 +2979,10 @@
         {
             "casa": "Estreia da Manhã Fc",
             "visitante": "caximbobol FC",
-            "placar_casa": 0,
-            "placar_visitante": 0,
-            "placar_casa_capitao": 0,
-            "placar_visitante_capitao": 0
+            "placar_casa": 2,
+            "placar_visitante": 14,
+            "placar_casa_capitao": 2,
+            "placar_visitante_capitao": 14
         },
         {
             "casa": "Total 12 FC",
@@ -3027,10 +3027,10 @@
         {
             "casa": "S.E. BURROW LSU",
             "visitante": "S.C Milagroso",
-            "placar_casa": 7,
-            "placar_visitante": 2,
-            "placar_casa_capitao": 7,
-            "placar_visitante_capitao": 2
+            "placar_casa": 9,
+            "placar_visitante": 9,
+            "placar_casa_capitao": 9,
+            "placar_visitante_capitao": 9
         }
     ],
     "Rodada 38": [
