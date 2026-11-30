@@ -2955,9 +2955,9 @@
         {
             "casa": "Decc F.C",
             "visitante": "JAKTE FC",
-            "placar_casa": 60,
+            "placar_casa": 59,
             "placar_visitante": 76,
-            "placar_casa_capitao": 61,
+            "placar_casa_capitao": 60,
             "placar_visitante_capitao": 81
         },
         {
@@ -3003,33 +3003,33 @@
         {
             "casa": "Coringudo da Zn",
             "visitante": "OPPURETTO FC10",
-            "placar_casa": 25,
+            "placar_casa": 26,
             "placar_visitante": 83,
-            "placar_casa_capitao": 25,
+            "placar_casa_capitao": 26,
             "placar_visitante_capitao": 92
         },
         {
             "casa": "ArroganTRI/PR",
             "visitante": "Everbary",
-            "placar_casa": 29,
+            "placar_casa": 28,
             "placar_visitante": 101,
-            "placar_casa_capitao": 29,
+            "placar_casa_capitao": 28,
             "placar_visitante_capitao": 109
         },
         {
             "casa": "Realdonatello",
             "visitante": "Ronaldito FC",
-            "placar_casa": 37,
-            "placar_visitante": 99,
-            "placar_casa_capitao": 43,
-            "placar_visitante_capitao": 104
+            "placar_casa": 40,
+            "placar_visitante": 100,
+            "placar_casa_capitao": 46,
+            "placar_visitante_capitao": 105
         },
         {
             "casa": "S.E. BURROW LSU",
             "visitante": "S.C Milagroso",
-            "placar_casa": 63,
+            "placar_casa": 65,
             "placar_visitante": 61,
-            "placar_casa_capitao": 73,
+            "placar_casa_capitao": 75,
             "placar_visitante_capitao": 66
         }
     ],
