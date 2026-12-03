@@ -38,6 +38,8 @@ const TEAM_IDS = {
     "ArroganTRI/PR": 8631132, "Realdonatello": 50612459,
 };
 
+const ULTIMA_RODADA = 38;
+
 const normalize = (name) => name?.toLowerCase().replace(/\s+/g, ' ').trim();
 
 function loadCalendario() {
@@ -190,14 +192,20 @@ function listRodadasPendentes(calendario, rodadaAtual) {
 
 async function fetchMercadoStatus() {
     const statusRes = await axios.get('https://api.cartola.globo.com/mercado/status', { headers });
-    const { rodada_atual, status_mercado } = statusRes.data;
+    const { rodada_atual, status_mercado, game_over } = statusRes.data;
     const isAoVivo = status_mercado === 2;
+    // Ultima rodada da temporada: depois que ela comeca (mercado nao esta aberto),
+    // nao existe "proxima rodada" - a rodada atual e a que precisa ser consolidada
+    // e contada na classificacao.
+    const ultimaRodada = ULTIMA_RODADA;
+    const fimDeTemporada = rodada_atual >= ultimaRodada && (status_mercado !== 1 || game_over === true);
     return {
         rodada_atual,
         status_mercado,
         isAoVivo,
-        mercado_aberto: !isAoVivo,
-        rodadaAlvoPadrao: isAoVivo ? rodada_atual : Math.max(1, rodada_atual - 1)
+        fimDeTemporada,
+        mercado_aberto: status_mercado === 1,
+        rodadaAlvoPadrao: (isAoVivo || fimDeTemporada) ? rodada_atual : Math.max(1, rodada_atual - 1)
     };
 }
 
@@ -502,7 +510,7 @@ async function runSync() {
         };
     }
 
-    const { rodada_atual, isAoVivo, mercado_aberto, rodadaAlvoPadrao } = status;
+    const { rodada_atual, isAoVivo, fimDeTemporada, mercado_aberto, rodadaAlvoPadrao } = status;
     const pendentes = listRodadasPendentes(calendario, rodada_atual);
 
     if (pendentes.length) {
@@ -547,8 +555,10 @@ async function runSync() {
         console.log('calendario_2026.json atualizado.');
     }
 
+    // Na ultima rodada a tabela inclui a propria rodada atual (limite exclusivo = rodada + 1).
     const rodadaLimite = rodada_atual || inferRodadaLimite(calendario);
-    const tabela = calculateStandings(calendario, rodadaLimite);
+    const limiteTabela = fimDeTemporada ? rodadaLimite + 1 : rodadaLimite;
+    const tabela = calculateStandings(calendario, limiteTabela);
     const estatisticas = buildEstatisticas(tabela, safList);
     const nowIso = new Date().toISOString();
 
@@ -564,6 +574,7 @@ async function runSync() {
             mercado_aberto: mercado_aberto !== false,
             syncOk,
             houveMudanca,
+            fimDeTemporada: !!fimDeTemporada,
             backfill: pendentes
         }
     };

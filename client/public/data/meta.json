@@ -1,10 +1,11 @@
 {
-  "lastSyncAt": "2026-12-03T11:25:21.987Z",
-  "lastUpdate": "08:25",
+  "lastSyncAt": "2026-12-03T23:34:02.079Z",
+  "lastUpdate": "20:34",
   "rodada": 38,
-  "live": true,
+  "live": false,
   "mercado_aberto": false,
   "syncOk": true,
   "houveMudanca": true,
-  "backfill": []
+  "backfill": [],
+  "fimDeTemporada": true
 }
