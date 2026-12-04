@@ -3037,82 +3037,82 @@
         {
             "casa": "BOTTONS CASCAVEL",
             "visitante": "Decc F.C",
-            "placar_casa": 58,
-            "placar_visitante": 86,
-            "placar_casa_capitao": 60,
-            "placar_visitante_capitao": 87
+            "placar_casa": 60,
+            "placar_visitante": 92,
+            "placar_casa_capitao": 4,
+            "placar_visitante_capitao": 2
         },
         {
             "casa": "Data CFC",
             "visitante": "JAKTE FC",
-            "placar_casa": 78,
-            "placar_visitante": 48,
-            "placar_casa_capitao": 80,
-            "placar_visitante_capitao": 48
+            "placar_casa": 83,
+            "placar_visitante": 53,
+            "placar_casa_capitao": 5,
+            "placar_visitante_capitao": 1
         },
         {
             "casa": "caximbobol FC",
             "visitante": "LUIGIONEL MESSI",
-            "placar_casa": 86,
-            "placar_visitante": 71,
-            "placar_casa_capitao": 88,
-            "placar_visitante_capitao": 77
+            "placar_casa": 90,
+            "placar_visitante": 75,
+            "placar_casa_capitao": 4,
+            "placar_visitante_capitao": 12
         },
         {
             "casa": "Wakanda_sport_club",
             "visitante": "Pepethinaikos AC",
-            "placar_casa": 72,
-            "placar_visitante": 85,
-            "placar_casa_capitao": 78,
-            "placar_visitante_capitao": 87
+            "placar_casa": 77,
+            "placar_visitante": 90,
+            "placar_casa_capitao": 12,
+            "placar_visitante_capitao": 5
         },
         {
             "casa": "C. E. Olhodaguense",
             "visitante": "Estreia da Manhã Fc",
-            "placar_casa": 73,
-            "placar_visitante": 78,
-            "placar_casa_capitao": 79,
-            "placar_visitante_capitao": 80
+            "placar_casa": 77,
+            "placar_visitante": 84,
+            "placar_casa_capitao": 12,
+            "placar_visitante_capitao": 5
         },
         {
             "casa": "OPPURETTO FC10",
             "visitante": "Total 12 FC",
-            "placar_casa": 52,
-            "placar_visitante": 70,
-            "placar_casa_capitao": 54,
-            "placar_visitante_capitao": 72
+            "placar_casa": 58,
+            "placar_visitante": 75,
+            "placar_casa_capitao": 4,
+            "placar_visitante_capitao": 5
         },
         {
             "casa": "Everbary",
             "visitante": "CL11 FC",
-            "placar_casa": 68,
-            "placar_visitante": 71,
-            "placar_casa_capitao": 70,
-            "placar_visitante_capitao": 73
+            "placar_casa": 72,
+            "placar_visitante": 75,
+            "placar_casa_capitao": 4,
+            "placar_visitante_capitao": 4
         },
         {
             "casa": "Ronaldito FC",
             "visitante": "Coringudo da Zn",
-            "placar_casa": 65,
-            "placar_visitante": 31,
-            "placar_casa_capitao": 71,
-            "placar_visitante_capitao": 32
+            "placar_casa": 68,
+            "placar_visitante": 33,
+            "placar_casa_capitao": 12,
+            "placar_visitante_capitao": 2
         },
         {
             "casa": "S.C Milagroso",
             "visitante": "ArroganTRI/PR",
-            "placar_casa": 85,
-            "placar_visitante": 10,
-            "placar_casa_capitao": 87,
-            "placar_visitante_capitao": 10
+            "placar_casa": 90,
+            "placar_visitante": 11,
+            "placar_casa_capitao": 5,
+            "placar_visitante_capitao": 0
         },
         {
             "casa": "S.E. BURROW LSU",
             "visitante": "Realdonatello",
-            "placar_casa": 70,
-            "placar_visitante": 39,
-            "placar_casa_capitao": 72,
-            "placar_visitante_capitao": 41
+            "placar_casa": 75,
+            "placar_visitante": 41,
+            "placar_casa_capitao": 4,
+            "placar_visitante_capitao": 4
         }
     ]
 }
